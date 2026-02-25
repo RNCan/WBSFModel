@@ -13,7 +13,7 @@
   <PropertyGroup Label="Globals">
     <ProjectGuid>{E0F91835-E883-4E95-8E6E-229976026583}</ProjectGuid>
     <RootNamespace>Models</RootNamespace>
-    <ProjectName>StandardisedPrecipitationEvapotranspirationIndex</ProjectName>
+    <ProjectName>SPEI</ProjectName>
     <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
@@ -102,20 +102,24 @@
     </ProjectReference>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="..\..\src\StandardizedPrecipitationEvapotranspirationIndex\auxiliary.cpp" />
-    <ClCompile Include="..\..\src\StandardizedPrecipitationEvapotranspirationIndex\lmoments.cpp" />
-    <ClCompile Include="..\..\src\StandardizedPrecipitationEvapotranspirationIndex\pdfs.cpp" />
-    <ClCompile Include="..\..\src\StandardizedPrecipitationEvapotranspirationIndex\spei.cpp" />
-    <ClCompile Include="..\..\src\StandardizedPrecipitationEvapotranspirationIndex\SPEIModel.cpp" />
-    <ClCompile Include="..\..\src\StandardizedPrecipitationEvapotranspirationIndex\Thornthwaite.cpp" />
+    <ClCompile Include="..\..\src\StdPrcpETIndex\auxiliary.cpp" />
+    <ClCompile Include="..\..\src\StdPrcpETIndex\lmoments.cpp" />
+    <ClCompile Include="..\..\src\StdPrcpETIndex\pdfs.cpp" />
+    <ClCompile Include="..\..\src\StdPrcpETIndex\spei.cpp" />
+    <ClCompile Include="..\..\src\StdPrcpETIndex\SPEIModel.cpp" />
+    <ClCompile Include="..\..\src\StdPrcpETIndex\Thornthwaite.cpp" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="..\..\src\StandardizedPrecipitationEvapotranspirationIndex\auxiliary.h" />
-    <ClInclude Include="..\..\src\StandardizedPrecipitationEvapotranspirationIndex\lmoments.h" />
-    <ClInclude Include="..\..\src\StandardizedPrecipitationEvapotranspirationIndex\pdfs.h" />
-    <ClInclude Include="..\..\src\StandardizedPrecipitationEvapotranspirationIndex\spei.h" />
-    <ClInclude Include="..\..\src\StandardizedPrecipitationEvapotranspirationIndex\SPEIModel.h" />
-    <ClInclude Include="..\..\src\StandardizedPrecipitationEvapotranspirationIndex\Thornthwaite.h" />
+    <ClInclude Include="..\..\src\StdPrcpETIndex\auxiliary.h" />
+    <ClInclude Include="..\..\src\StdPrcpETIndex\lmoments.h" />
+    <ClInclude Include="..\..\src\StdPrcpETIndex\pdfs.h" />
+    <ClInclude Include="..\..\src\StdPrcpETIndex\spei.h" />
+    <ClInclude Include="..\..\src\StdPrcpETIndex\SPEIModel.h" />
+    <ClInclude Include="..\..\src\StdPrcpETIndex\Thornthwaite.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="..\..\src\StdPrcpETIndex\CMakeLists.txt" />
+    <Text Include="..\..\src\StdPrcpETIndex\readme.txt" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
