@@ -1,6 +1,6 @@
-######################  SoilMoistureIndex  ######################
+######################  StdPrcpETIndex  ######################
 
-project(StandardizedPrecipitationEvapotranspirationIndex)
+project(StdPrcpETIndex)
 
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -13,11 +13,11 @@ include_directories(
 )
 
 # Build as dynamic library
-add_library(StandardizedPrecipitationEvapotranspirationIndex SHARED
+add_library(StdPrcpETIndex SHARED
   ${SOURCE_FILES}
 )
 
-target_link_libraries(StandardizedPrecipitationEvapotranspirationIndex PUBLIC
+target_link_libraries(StdPrcpETIndex PUBLIC
 	WBSFBasic
 	WBSFModelBased
 	WBSFWeatherBased
